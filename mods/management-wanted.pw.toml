@@ -1,0 +1,13 @@
+name = "Five Nights at Freddy's: Management Wanted | FNAF MW"
+filename = "fnafmw-alpha-1.0.0-snapshot-1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AfaWrHwE/versions/7sXR5nYv/fnafmw-alpha-1.0.0-snapshot-1.1.jar"
+hash-format = "sha512"
+hash = "c517c6c873c078ac83da291c45b69c581c692d1a27d1f664f6b65bb8d779da0bc68d5daed7e3557c43cf0de57c18a273054f056eec24a3118545f6dbbc5a15c7"
+
+[update]
+[update.modrinth]
+mod-id = "AfaWrHwE"
+version = "7sXR5nYv"

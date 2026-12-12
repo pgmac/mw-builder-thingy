@@ -1,0 +1,16 @@
+name = "MW Builder Thingy"
+author = "Paul Macdonnell"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "30a33cec8f7ddc31becea46fd61f7bc9fa64a56472242262ef2bf71778a6dbd4"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
+
+[options]
+acceptable-game-versions = ["1.21.1"]

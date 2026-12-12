@@ -1,0 +1,41 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/fnaf-music-disk-mod.pw.toml"
+hash = "76df94d8519d6f34fda43ce1d2218c6f96caa446a039595adb4cc37f38c2df90"
+metafile = true
+
+[[files]]
+file = "mods/framedblocks.pw.toml"
+hash = "6d937e4bbf525c3d446fb1fc37cc9909a5a5cbecbd4f4451872bf94dbc06d986"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "5a26489b734991c0511abfe43bf9143c935b8483d854a78fecd2e84993fb09cc"
+metafile = true
+
+[[files]]
+file = "mods/management-wanted.pw.toml"
+hash = "0d15aed47779aec14106e9dc3e881f49967136f2544bc9fe3eedcb4f95dbc28f"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "40ea8f866fbe03a1332a2afc05aab3a4ccbe9c818c18b7f563b23ad82b7b23ad"
+metafile = true
+
+[[files]]
+file = "mods/veil-bonk.pw.toml"
+hash = "4bcac2b12c0355cc2e8beb0a8056845e12b1503f1ca31cdb61babd9c30607387"
+metafile = true
+
+[[files]]
+file = "mods/veil.pw.toml"
+hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
+metafile = true
+
+[[files]]
+file = "mods/vista_tv.pw.toml"
+hash = "4699d6a6192460ce797feb111f3f665e889a532a22cc380888d9dafe99c67160"
+metafile = true

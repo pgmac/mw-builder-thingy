@@ -1,0 +1,13 @@
+name = "FNaF Music Disk Mod"
+filename = "FMDM-NeoForge-1.21.1-7.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Uhcgsuxn/versions/mWeFkZzW/FMDM-NeoForge-1.21.1-7.3.jar"
+hash-format = "sha512"
+hash = "1d087a35aa515214a150d4f99fb190817308de7cb70db6e97ab85be8a67db6aca8f3af326f8e4eff2482534abce2ccb3776c2b85ca6a3ed739b107edc99a0264"
+
+[update]
+[update.modrinth]
+mod-id = "Uhcgsuxn"
+version = "mWeFkZzW"
